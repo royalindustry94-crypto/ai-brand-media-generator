@@ -1,17 +1,13 @@
 [theme]
 primaryColor = "#667eea"
-backgroundColor = "#f0f2f6"
-secondaryBackgroundColor = "#e6eef1"
-textColor = "#31333d"
+backgroundColor = "#f8f9fa"
+secondaryBackgroundColor = "#e8eaed"
+textColor = "#262730"
 font = "sans serif"
 
 [client]
 showErrorDetails = true
 
-[logger]
-level = "info"
-
 [server]
 headless = true
-port = 8501
-enableXsrfProtection = true
+maxUploadSize = 200
